@@ -1,0 +1,366 @@
+{
+  "kit_version": "2.0.0",
+  "python_version": "3.15.3",
+  "selector_mode": "ucb1",
+  "time_limit_per_problem": 2.5,
+  "evolve_enabled": false,
+  "all_feasible": true,
+  "mean_improvement_pct": 30.578,
+  "total_elapsed_seconds": 9.8086,
+  "benchmarks": [
+    {
+      "problem_name": "cvrptw",
+      "initial_objective": 3245.792135,
+      "best_objective": 2237.665777,
+      "improvement_pct": 31.059,
+      "feasible": true,
+      "violations": [],
+      "iterations": 503,
+      "elapsed_seconds": 2.4507,
+      "restarts": 1,
+      "reheats": 2,
+      "metrics": {
+        "num_vehicles": 11,
+        "total_distance": 1137.6658
+      },
+      "destroy_stats": [
+        {
+          "name": "cvrptw_random",
+          "uses": 237,
+          "best_hits": 11,
+          "improve_hits": 96,
+          "accept_hits": 223,
+          "total_reward": 95.4409,
+          "weight": 2.2635,
+          "mean_reward": 0.4027
+        },
+        {
+          "name": "cvrptw_shaw",
+          "uses": 172,
+          "best_hits": 4,
+          "improve_hits": 61,
+          "accept_hits": 160,
+          "total_reward": 62.6292,
+          "weight": 2.3807,
+          "mean_reward": 0.3641
+        },
+        {
+          "name": "cvrptw_worst",
+          "uses": 59,
+          "best_hits": 0,
+          "improve_hits": 7,
+          "accept_hits": 44,
+          "total_reward": 12.1565,
+          "weight": 1.1127,
+          "mean_reward": 0.206
+        },
+        {
+          "name": "cvrptw_route",
+          "uses": 35,
+          "best_hits": 0,
+          "improve_hits": 1,
+          "accept_hits": 11,
+          "total_reward": 2.8937,
+          "weight": 0.5511,
+          "mean_reward": 0.0827
+        }
+      ],
+      "repair_stats": [
+        {
+          "name": "cvrptw_regret2",
+          "uses": 237,
+          "best_hits": 11,
+          "improve_hits": 96,
+          "accept_hits": 223,
+          "total_reward": 95.4409,
+          "weight": 2.2635,
+          "mean_reward": 0.4027
+        },
+        {
+          "name": "cvrptw_regret3",
+          "uses": 172,
+          "best_hits": 4,
+          "improve_hits": 61,
+          "accept_hits": 160,
+          "total_reward": 62.6292,
+          "weight": 2.3807,
+          "mean_reward": 0.3641
+        },
+        {
+          "name": "cvrptw_greedy",
+          "uses": 59,
+          "best_hits": 0,
+          "improve_hits": 7,
+          "accept_hits": 44,
+          "total_reward": 12.1565,
+          "weight": 1.1127,
+          "mean_reward": 0.206
+        },
+        {
+          "name": "cvrptw_randomized",
+          "uses": 35,
+          "best_hits": 0,
+          "improve_hits": 1,
+          "accept_hits": 11,
+          "total_reward": 2.8937,
+          "weight": 0.5511,
+          "mean_reward": 0.0827
+        }
+      ],
+      "selector_mode": "ucb1"
+    },
+    {
+      "problem_name": "jssp",
+      "initial_objective": 676.0,
+      "best_objective": 530.0,
+      "improvement_pct": 21.598,
+      "feasible": true,
+      "violations": [],
+      "iterations": 69,
+      "elapsed_seconds": 2.4518,
+      "restarts": 1,
+      "reheats": 2,
+      "metrics": {
+        "makespan": 530,
+        "n_jobs": 12,
+        "n_machines": 10
+      },
+      "destroy_stats": [
+        {
+          "name": "jssp_critical_block",
+          "uses": 26,
+          "best_hits": 4,
+          "improve_hits": 7,
+          "accept_hits": 13,
+          "total_reward": 7.8717,
+          "weight": 1.5427,
+          "mean_reward": 0.3028
+        },
+        {
+          "name": "jssp_machine_window",
+          "uses": 23,
+          "best_hits": 1,
+          "improve_hits": 7,
+          "accept_hits": 12,
+          "total_reward": 6.1722,
+          "weight": 1.2921,
+          "mean_reward": 0.2684
+        },
+        {
+          "name": "jssp_random_segment",
+          "uses": 20,
+          "best_hits": 1,
+          "improve_hits": 5,
+          "accept_hits": 9,
+          "total_reward": 4.8978,
+          "weight": 1.1761,
+          "mean_reward": 0.2449
+        }
+      ],
+      "repair_stats": [
+        {
+          "name": "jssp_earliest_completion",
+          "uses": 26,
+          "best_hits": 4,
+          "improve_hits": 7,
+          "accept_hits": 13,
+          "total_reward": 7.8717,
+          "weight": 1.5427,
+          "mean_reward": 0.3028
+        },
+        {
+          "name": "jssp_mwkr_repair",
+          "uses": 23,
+          "best_hits": 1,
+          "improve_hits": 7,
+          "accept_hits": 12,
+          "total_reward": 6.1722,
+          "weight": 1.2921,
+          "mean_reward": 0.2684
+        },
+        {
+          "name": "jssp_randomized",
+          "uses": 20,
+          "best_hits": 1,
+          "improve_hits": 5,
+          "accept_hits": 9,
+          "total_reward": 4.8978,
+          "weight": 1.1761,
+          "mean_reward": 0.2449
+        }
+      ],
+      "selector_mode": "ucb1"
+    },
+    {
+      "problem_name": "mdbp",
+      "initial_objective": 41.0,
+      "best_objective": 34.0,
+      "improvement_pct": 17.073,
+      "feasible": true,
+      "violations": [],
+      "iterations": 181,
+      "elapsed_seconds": 2.4505,
+      "restarts": 1,
+      "reheats": 1,
+      "metrics": {
+        "num_bins": 34,
+        "avg_utilization_pct": 94.18
+      },
+      "destroy_stats": [
+        {
+          "name": "mdbp_least_filled",
+          "uses": 109,
+          "best_hits": 18,
+          "improve_hits": 65,
+          "accept_hits": 109,
+          "total_reward": 59.1798,
+          "weight": 3.4607,
+          "mean_reward": 0.5429
+        },
+        {
+          "name": "mdbp_random_items",
+          "uses": 17,
+          "best_hits": 0,
+          "improve_hits": 0,
+          "accept_hits": 11,
+          "total_reward": 2.2,
+          "weight": 1.0137,
+          "mean_reward": 0.1294
+        },
+        {
+          "name": "mdbp_bottleneck_dim",
+          "uses": 55,
+          "best_hits": 5,
+          "improve_hits": 24,
+          "accept_hits": 54,
+          "total_reward": 23.6412,
+          "weight": 2.6661,
+          "mean_reward": 0.4298
+        }
+      ],
+      "repair_stats": [
+        {
+          "name": "mdbp_dot_product_bfd",
+          "uses": 50,
+          "best_hits": 4,
+          "improve_hits": 28,
+          "accept_hits": 49,
+          "total_reward": 24.6312,
+          "weight": 2.9862,
+          "mean_reward": 0.4926
+        },
+        {
+          "name": "mdbp_angle_cosine",
+          "uses": 32,
+          "best_hits": 0,
+          "improve_hits": 14,
+          "accept_hits": 28,
+          "total_reward": 12.0453,
+          "weight": 2.4716,
+          "mean_reward": 0.3764
+        },
+        {
+          "name": "mdbp_max_dim_bfd",
+          "uses": 62,
+          "best_hits": 14,
+          "improve_hits": 33,
+          "accept_hits": 60,
+          "total_reward": 32.6215,
+          "weight": 3.403,
+          "mean_reward": 0.5262
+        },
+        {
+          "name": "mdbp_randomized_bf",
+          "uses": 37,
+          "best_hits": 5,
+          "improve_hits": 14,
+          "accept_hits": 37,
+          "total_reward": 15.723,
+          "weight": 2.4407,
+          "mean_reward": 0.4249
+        }
+      ],
+      "selector_mode": "ucb1"
+    },
+    {
+      "problem_name": "qap",
+      "initial_objective": 27444.0,
+      "best_objective": 13014.0,
+      "improvement_pct": 52.58,
+      "feasible": true,
+      "violations": [],
+      "iterations": 256,
+      "elapsed_seconds": 2.4508,
+      "restarts": 1,
+      "reheats": 1,
+      "metrics": {
+        "n_facilities": 36
+      },
+      "destroy_stats": [
+        {
+          "name": "qap_high_cost",
+          "uses": 96,
+          "best_hits": 8,
+          "improve_hits": 17,
+          "accept_hits": 91,
+          "total_reward": 30.258,
+          "weight": 2.4209,
+          "mean_reward": 0.3152
+        },
+        {
+          "name": "qap_spatial_cluster",
+          "uses": 99,
+          "best_hits": 8,
+          "improve_hits": 21,
+          "accept_hits": 96,
+          "total_reward": 32.0208,
+          "weight": 2.3482,
+          "mean_reward": 0.3234
+        },
+        {
+          "name": "qap_random",
+          "uses": 61,
+          "best_hits": 3,
+          "improve_hits": 9,
+          "accept_hits": 48,
+          "total_reward": 15.0218,
+          "weight": 1.6141,
+          "mean_reward": 0.2463
+        }
+      ],
+      "repair_stats": [
+        {
+          "name": "qap_regret2",
+          "uses": 99,
+          "best_hits": 8,
+          "improve_hits": 21,
+          "accept_hits": 96,
+          "total_reward": 32.0208,
+          "weight": 2.3482,
+          "mean_reward": 0.3234
+        },
+        {
+          "name": "qap_cheapest",
+          "uses": 96,
+          "best_hits": 8,
+          "improve_hits": 17,
+          "accept_hits": 91,
+          "total_reward": 30.258,
+          "weight": 2.4209,
+          "mean_reward": 0.3152
+        },
+        {
+          "name": "qap_randomized",
+          "uses": 61,
+          "best_hits": 3,
+          "improve_hits": 9,
+          "accept_hits": 48,
+          "total_reward": 15.0218,
+          "weight": 1.6141,
+          "mean_reward": 0.2463
+        }
+      ],
+      "selector_mode": "ucb1"
+    }
+  ]
+}

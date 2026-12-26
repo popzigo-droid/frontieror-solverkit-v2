@@ -1,0 +1,22 @@
+# FrontierOR Challenge — Main Track Sandbox Configuration Template
+# Runs cleanly inside network-isolated gVisor sandboxes (2 vCPU, 4 GB RAM, 1 GB disk).
+# Zero mandatory external PyPI packages required; stdlib-first with optional HiGHS/SciPy/OR-Tools hooks.
+
+[submission]
+name = "frontier-or-solverkit"
+version = "2.0.0"
+track = "main"
+entrypoint = "solve.py"
+python_version = "3.12"
+license = "MIT"
+
+[dependencies]
+# Core engine requires zero external dependencies.
+# Add up to 50 open-source PyPI packages below if problem-specific solvers need them.
+pypi = []
+
+[runtime]
+default_time_limit_seconds = 30.0
+safety_margin_seconds = 0.75
+deterministic_seed = 42
+selector_mode = "ucb1"
